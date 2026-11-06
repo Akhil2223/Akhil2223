@@ -33,6 +33,7 @@ I am a Computer Engineering graduate specializing in bare-metal firmware and rea
 
 | Project | Highlights | Stack |
 | --- | --- | --- |
+| [**STM32 UART Command Shell**](https://github.com/Akhil2223/stm32-uart-command-shell) | Interrupt-driven UART shell on STM32L476 with a ring-buffered command parser, a runtime-adjustable TIM6 hardware timer, and ADC temperature sensing using factory two-point calibration. | `STM32` - `C` - `HAL` |
 | [**6-DOF Real-Time Pose Tracking**](https://github.com/Akhil2223/Physically-Constrained-6-D-Pose-Tracking) | Built an embedded 2D-feature-detection, 3D-pose-recovery, and Kalman-smoothing pipeline with end-to-end latency below **50 ms**; validated memory and stack use on STM32. | `STM32` - `Python` - `GDB` |
 | **Gesture Control System** | Developed interrupt-driven I2C firmware for an MPU6050 with real-time orientation computation, Bluetooth/Wi-Fi integration, and 100% sensor-read reliability across an 8-hour run. | `Arduino` - `MPU6050` - `I2C` |
 | **RF Zonal Speed Control** | Developed an STM32 and RF-based system for automatic, zone-triggered vehicle speed regulation, reducing average restricted-zone speed by **25%** in a pilot deployment. | `STM32` - `RF` - `IoT` |
@@ -52,41 +53,4 @@ I am a Computer Engineering graduate specializing in bare-metal firmware and rea
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Akhil2223&show_icons=true&hide_border=true&theme=transparent" alt="Akhilesh's GitHub statistics" />
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Akhil2223&hide_border=true&theme=transparent" alt="Akhilesh's contribution streak" />
-</p># Hi, I'm Akhilesh Katari
-
-### Developer | Problem solver
-
-I enjoy building useful software and exploring practical technical problems.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Akhil2223-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Akhil2223)
-
----
-
-## About me
-
-- Building projects and strengthening my software-development skills
-- Interested in thoughtful problem solving and continuous learning
-- Open to collaborating on meaningful projects
-
-## Featured project
-
-| Project | Description |
-| --- | --- |
-| [**Physically Constrained 6D Pose Tracking**](https://github.com/Akhil2223/Physically-Constrained-6-D-Pose-Tracking) | A project focused on physically constrained 6D pose tracking. |
-
----
-
-## GitHub activity
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Akhil2223&show_icons=true&hide_border=true&theme=transparent" alt="Akhilesh's GitHub statistics" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Akhil2223&hide_border=true&theme=transparent" alt="Akhilesh's contribution streak" />
 </p>
-
----
-
-## Connect
-
-- GitHub: [@Akhil2223](https://github.com/Akhil2223)
-
-<!-- Add LinkedIn, portfolio, email, skills, and more projects as they become available. -->
